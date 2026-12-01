@@ -40,8 +40,7 @@ except ImportError:   # ollama package not installed: fall back to template expl
 
 ### Config
 FLAGGED_FILE = os.getenv("FLAGGED_CSV") or str(BASE / "flagged_events.csv")   # output from score_flows.py
-# MODEL = "dr-ry/foundation-sec-8b-instruct-chat-GGUF"
-MODEL = "llama3.2:3b"
+MODEL = "dr-ry/foundation-sec-8b-instruct-chat-GGUF"
 
 # TODO: Once Kylie pushes her training data/context file to GitHub,
 # load it here and pass it into the system prompt as additional context.
